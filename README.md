@@ -1,4 +1,4 @@
-# 🏥 Smart Hospital Appointment Management System
+# 🏥 Smart Hospital Management System
 
 A Python-based hospital appointment management system with a **Kivy-powered graphical user interface (GUI)** that allows administrators to manage patients, doctors, and appointments efficiently.
 
