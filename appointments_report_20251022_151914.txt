@@ -1,0 +1,8 @@
+Appointments Report
+Generated: 2025-10-22 15:19:14
+
+Date        Time    Patient             Doctor              
+----------------------------------------------------------------------
+2025-10-17  11:30   test1               Testdoc             
+2025-10-20  11:30   test1               Testdoc             
+2025-12-10  14:00   josh                Testdoc             
